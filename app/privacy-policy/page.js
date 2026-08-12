@@ -1,86 +1,18 @@
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 
+const CONTENT = `<p>Surena Travels Pvt Limited ("we", "us", "our") respects your privacy. This Privacy Policy explains what personal information we collect through www.surenatravels.lk, how we use it, and your rights regarding it.</p><h3>2.1 Information We Collect</h3><ul><li><strong>Booking/contact details:</strong> name, phone number, email address, pickup/drop-off points, travel dates, seat preferences, and parcel sender/recipient details.</li><li><strong>Payment information:</strong> when you pay online, your card/payment details are entered directly into our payment gateway's secure payment page. We do not collect, see, or store your full card number, CVV/CVC, or card PIN. We only receive a transaction reference, status (success/failure), and the last 4 digits of the card (if provided by the gateway) for record-keeping.</li><li><strong>Technical data:</strong> IP address, browser type, device information, and cookies collected automatically when you browse the Website (see Section 2.5).</li><li><strong>Communications:</strong> records of calls, emails, or messages you send us for bookings or support.</li></ul><h3>2.2 How We Use Your Information</h3><p>We use the information collected to:</p><ul><li>process and confirm bus ticket bookings and parcel bookings;</li><li>communicate booking confirmations, schedule changes, cancellations, and delivery updates;</li><li>process refunds and resolve payment disputes;</li><li>respond to customer service enquiries and complaints;</li><li>comply with legal, tax, and regulatory obligations in Sri Lanka;</li><li>improve our Website and services.</li></ul><p>We do not sell or rent your personal information to third parties for marketing purposes.</p><h3>2.3 Sharing of Information</h3><p>We may share limited information with:</p><ul><li>Payment gateway/acquiring bank (PayHere) — solely to process your payment securely.</li><li>Law enforcement or regulators — where required by Sri Lankan law.</li><li>Service providers who help us operate the Website (e.g. hosting, SMS/email providers), under confidentiality obligations.</li></ul><p>We do not share your information with any other party for their own marketing use.</p><h3>2.4 Data Security</h3><p>We apply reasonable technical and organisational measures to protect your personal information from unauthorised access, loss, or misuse. All online payments are processed over an encrypted (HTTPS/TLS) connection through our PCI-DSS compliant payment gateway. However, no method of transmission over the internet is 100% secure, and we cannot guarantee absolute security.</p><h3>2.5 Cookies</h3><p>Our Website may use cookies to remember your preferences and understand how visitors use the site. You can disable cookies in your browser settings; this may affect certain features of the Website.</p><h3>2.6 Data Retention</h3><p>We retain booking, payment reference, and communication records for as long as necessary to fulfil the purposes described above and to meet our legal, accounting, or tax obligations (typically 5 years from the date of the transaction).</p><h3>2.7 Your Rights</h3><p>You may contact us to:</p><ul><li>request a copy of the personal information we hold about you;</li><li>request correction of inaccurate information;</li><li>request deletion of your information, subject to our legal/record-keeping obligations;</li><li>withdraw consent for marketing communications.</li></ul><p>To exercise these rights, email surenatravels@gmail.com.</p><h3>2.8 Children's Privacy</h3><p>Our Website is not directed at children under 18. We do not knowingly collect personal information from children without parental/guardian involvement (e.g. booking on behalf of a minor traveller).</p><h3>2.9 Changes to This Policy</h3><p>We may update this Privacy Policy from time to time. The "Last updated" date at the top of this page will reflect the latest revision. Continued use of the Website after changes are posted constitutes acceptance of the revised policy.</p><h3>2.10 Contact Us</h3><p>Surena Travels Pvt Limited, No. 83, Munai Street, Batticaloa 30000, Sri Lanka</p><p>Tel: +94 77 107 5670 | Email: surenatravels@gmail.com</p>`;
+
 export default function PrivacyPolicyPage() {
   return (
     <>
       <Header />
-      <div className="container mx-auto px-4 py-6 md:py-8">
-        <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 text-[#4F1787]">
+      <div className="container mx-auto px-4 py-6 md:py-8 max-w-[900px]">
+        <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-1 text-[#4F1787]">
           Privacy Policy
         </h1>
-        <p className="mb-4 text-sm md:text-base">
-          This Privacy Policy explains how Surena Travels Pvt Limited (&apos;we,&apos;
-          &apos;us,&apos; or &apos;our&apos;) collects, uses, discloses, and protects your
-          information when you use our services and visit our website.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          Information We Collect
-        </h2>
-        <p className="mb-4 text-sm md:text-base">We may collect the following types of information:</p>
-        <ul className="list-disc list-inside mb-4 text-sm md:text-base">
-          <li>
-            Personal Identification Information: Name, contact details, and other information
-            you provide when booking our services.
-          </li>
-          <li>
-            Usage Data: Information about your interactions with our website, such as IP
-            addresses, browser types, and pages visited.
-          </li>
-        </ul>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          How We Use Your Information
-        </h2>
-        <p className="mb-4 text-sm md:text-base">We use the information we collect for the following purposes:</p>
-        <ul className="list-disc list-inside mb-4 text-sm md:text-base">
-          <li>To provide and manage our services.</li>
-          <li>To communicate with you, including sending updates and promotional materials.</li>
-          <li>To improve our website and services based on your feedback and usage patterns.</li>
-        </ul>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          Information Sharing and Disclosure
-        </h2>
-        <p className="mb-4 text-sm md:text-base">
-          We do not sell, trade, or otherwise transfer your personal information to outside
-          parties except in the following circumstances:
-        </p>
-        <ul className="list-disc list-inside mb-4 text-sm md:text-base">
-          <li>With your consent.</li>
-          <li>To comply with legal obligations or enforce our policies.</li>
-          <li>To protect our rights, property, or safety, and that of our users or others.</li>
-        </ul>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">Data Security</h2>
-        <p className="mb-4 text-sm md:text-base">
-          We implement a variety of security measures to maintain the safety of your personal
-          information. However, please be aware that no method of transmission over the
-          Internet or electronic storage is completely secure.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">Your Rights</h2>
-        <p className="mb-4 text-sm md:text-base">
-          You have the right to access, correct, or delete your personal information. To
-          exercise these rights, please contact us using the information provided below.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">Contact Us</h2>
-        <p className="mb-4 text-sm md:text-base">
-          If you have any questions or concerns about this Privacy Policy, please contact us at:
-        </p>
-        <address className="mb-4 text-sm md:text-base">
-          Surena Travels Pvt Limited
-          <br />
-          Email: info@surena-travels.com
-          <br />
-          Phone: +94 123 456 789
-        </address>
-        <p className="mb-4 text-sm md:text-base">
-          This Privacy Policy may be updated from time to time. We will notify you of any
-          changes by posting the new Privacy Policy on our website.
-        </p>
+        <p className="text-sm text-gray-500 mb-6">Last updated: August 8, 2026</p>
+        <div className="legal-content" dangerouslySetInnerHTML={{ __html: CONTENT }} />
       </div>
       <Footer />
     </>

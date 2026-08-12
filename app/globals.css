@@ -1,3 +1,29 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+.legal-content {
+  color: #180161;
+  line-height: 1.7;
+}
+.legal-content p {
+  margin-bottom: 1rem;
+}
+.legal-content h3 {
+  color: #4f1787;
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+.legal-content ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+.legal-content li {
+  margin-bottom: 0.5rem;
+}
+.legal-content strong {
+  font-weight: 700;
+}

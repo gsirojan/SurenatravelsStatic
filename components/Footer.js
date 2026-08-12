@@ -4,6 +4,11 @@ export default function Footer() {
       <div className="flex flex-wrap gap-4 md:gap-10 justify-center px-4 md:px-16 py-8 md:py-12 text-center">
         <h1 className="text-[#180161] text-sm md:text-md">Surena Travels Pvt Limited</h1>
         <h1 className="text-[#180161] text-sm md:text-md">© All Rights Reserved</h1>
+        <a href="/refund-cancellation">
+          <h1 className="text-[#180161] text-sm md:text-md hover:text-[#4F1787] transition-colors">
+            Refund &amp; Cancellation Policy
+          </h1>
+        </a>
         <a href="/terms-conditions">
           <h1 className="text-[#180161] text-sm md:text-md hover:text-[#4F1787] transition-colors">
             Terms and Conditions

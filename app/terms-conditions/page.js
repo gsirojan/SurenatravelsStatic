@@ -1,83 +1,18 @@
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 
+const CONTENT = `<p>Please read these Terms &amp; Conditions ("Terms") carefully before using www.surenatravels.lk (the "Website") or booking any service with Surena Travels Pvt Limited ("Surena Travels", "we", "us", "our"). By booking a ticket, requesting a parcel service, or making a payment through the Website, you ("Customer", "you") agree to be bound by these Terms.</p><h3>3.1 About Us</h3><p>Surena Travels Pvt Limited is a passenger transport and courier/parcel service operating primarily between Batticaloa and Colombo, Sri Lanka, registered at No. 83, Munai Street, Batticaloa 30000. Business Registration No.: DS/MN/C/BR/1604.</p><h3>3.2 Services Offered</h3><ul><li>Scheduled and hired bus/passenger transport services.</li><li>Parcel/courier transport services between serviced routes. Parcels are carried office-to-office and must be collected by the recipient from our office at the destination; we do not offer doorstep/home delivery.</li><li>Bookings can be made via phone, in person, or through the Website (where online booking/payment is enabled).</li></ul><h3>3.3 Bookings and Payments</h3><ul><li>All fares are quoted in Sri Lankan Rupees (LKR) and are inclusive/exclusive of applicable taxes as displayed at checkout.</li><li>A booking is confirmed only once full payment (or the applicable deposit) is received and a confirmation is issued (by SMS, email, or verbal/phone confirmation).</li><li>Online payments are processed through our authorised third-party payment gateway. By making a payment, you confirm that the card/payment method used belongs to you or that you are authorised to use it.</li><li>We reserve the right to decline or cancel any booking suspected of fraud, error in fare, or unauthorised payment, in which case any amount paid will be refunded in accordance with our Refund Policy.</li></ul><h3>3.4 Customer Responsibilities</h3><ul><li>Provide accurate personal, contact, and travel/parcel details at the time of booking.</li><li>Arrive at the boarding point at least 15 minutes before scheduled departure. Surena Travels is not responsible for missed departures due to late arrival.</li><li>For parcels, accurately declare the contents, weight, and value. Prohibited or illegal items must not be sent through our parcel service.</li><li>The sender is responsible for informing the recipient that the parcel must be collected in person from our office at the destination, along with the parcel receipt/reference and valid identification. Surena Travels does not deliver parcels to a home or business address.</li></ul><h3>3.5 Our Responsibilities and Liability</h3><ul><li>We will make reasonable efforts to operate services on schedule but do not guarantee arrival/departure times, which may be affected by traffic, weather, road conditions, or circumstances beyond our control.</li><li>Our liability for delay, loss, or damage to parcels is limited to the value declared at the time of booking, whichever is lower, except where such limitation is not permitted by Sri Lankan law.</li><li>We are not liable for indirect or consequential loss (e.g. missed connections, loss of business) arising from delays or cancellations.</li><li>Nothing in these Terms limits any liability that cannot be excluded under the laws of Sri Lanka, including liability for death or personal injury caused by our negligence.</li></ul><h3>3.6 Cancellations, Amendments and Refunds</h3><p>Cancellations, amendments, and refunds are governed by our Refund &amp; Cancellation Policy (Section 1), which forms part of these Terms.</p><h3>3.7 Conduct on Board</h3><p>Passengers must comply with driver/staff instructions, refrain from carrying illegal or dangerous items, and behave in a manner that does not endanger other passengers or staff. We reserve the right to refuse or remove any passenger who violates these conditions, without refund.</p><h3>3.8 Intellectual Property</h3><p>All content on the Website (text, logo, images, design) is owned by or licensed to Surena Travels Pvt Limited and may not be copied or reused without our written permission.</p><h3>3.9 Third-Party Payment Gateway</h3><p>Payments made through the Website are processed by a licensed, PCI-DSS compliant third-party payment gateway (Pay Here). We are not responsible for any downtime, error, or issue arising directly from the payment gateway or your bank/card issuer, though we will assist in resolving disputed or failed transactions.</p><h3>3.10 Governing Law and Disputes</h3><p>These Terms are governed by the laws of the Democratic Socialist Republic of Sri Lanka. Any disputes arising from these Terms or your use of our services shall be subject to the exclusive jurisdiction of the courts of Sri Lanka.</p><h3>3.11 Changes to These Terms</h3><p>We may revise these Terms from time to time. Updated Terms will be posted on this page with a revised "Last updated" date and apply to bookings made after that date.</p><h3>3.12 Contact Us</h3><p>Surena Travels Pvt Limited, No. 83, Munai Street, Batticaloa 30000, Sri Lanka</p><p>Tel: +94 77 107 5665 / 065 222 6152 / 065 222 9152 | Email: surenatravels@gmail.com</p>`;
+
 export default function TermsConditionsPage() {
   return (
     <>
       <Header />
-      <div className="container mx-auto px-4 py-6 md:py-8">
-        <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-6 text-[#4F1787]">
+      <div className="container mx-auto px-4 py-6 md:py-8 max-w-[900px]">
+        <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold mb-1 text-[#4F1787]">
           Terms and Conditions
         </h1>
-        <p className="mb-4 text-sm md:text-base">
-          Welcome to Surena Travels Pvt Limited! These Terms and Conditions (&apos;Terms&apos;)
-          govern your use of our services and website. By using our services, you agree to
-          these Terms. Please read them carefully.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">1. Services</h2>
-        <p className="mb-4 text-sm md:text-base">
-          We provide passenger transport services between Batticaloa and Colombo. Our services
-          include comfortable seating, USB charging, and free water bottles. We also offer
-          parcel services.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          2. Booking and Payment
-        </h2>
-        <p className="mb-4 text-sm md:text-base">
-          Bookings can be made through our website or directly at our office. Payment for
-          services must be completed at the time of booking. We accept various forms of payment
-          as detailed on our booking page.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          3. Cancellations and Refunds
-        </h2>
-        <p className="mb-4 text-sm md:text-base">
-          Cancellations must be made at least 24 hours before the scheduled departure time to
-          receive a full refund. Refunds will be processed in accordance with our refund policy,
-          which is available on our website.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          4. Responsibilities
-        </h2>
-        <p className="mb-4 text-sm md:text-base">
-          You are responsible for ensuring that you arrive at the designated pickup location on
-          time. We are not responsible for any delays or issues caused by factors outside our
-          control.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          5. Limitation of Liability
-        </h2>
-        <p className="mb-4 text-sm md:text-base">
-          Our liability for any loss or damage arising from our services is limited to the
-          maximum extent permitted by law. We are not liable for any indirect, incidental, or
-          consequential damages.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">
-          6. Changes to Terms
-        </h2>
-        <p className="mb-4 text-sm md:text-base">
-          We reserve the right to modify these Terms at any time. Any changes will be posted on
-          our website, and your continued use of our services constitutes acceptance of the
-          updated Terms.
-        </p>
-
-        <h2 className="text-xl md:text-2xl font-semibold mb-4 text-[#4F1787]">7. Contact Us</h2>
-        <p className="mb-4 text-sm md:text-base">
-          If you have any questions about these Terms and Conditions, please contact us at:
-        </p>
-        <address className="mb-4 text-sm md:text-base">
-          Surena Travels Pvt Limited
-          <br />
-          Email: info@surena-travels.com
-          <br />
-          Phone: +94 123 456 789
-        </address>
+        <p className="text-sm text-gray-500 mb-6">Last updated: August 8, 2026</p>
+        <div className="legal-content" dangerouslySetInnerHTML={{ __html: CONTENT }} />
       </div>
       <Footer />
     </>
